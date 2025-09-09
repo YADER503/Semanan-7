@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+   <h1>Registro de usuario</h1>
+   <form action="#" method="post"> 
+     <fieldset>
+        <legend>Información personal</legend>
+        <label for="nombre">Nombre:</label>
+   <input type="text" id="nombre" name="nombre" required placeholder="Ingrese su nombre">
+        <br>
+        <label for="apellido">Apellido:</label>
+   <input type="text" id="apellido" name="apellido" required placeholder="Ingrese su apellido">
+        <br>
+        <label for="fecha">Fecha de Nacimiento:</label>
+   <input type="date" id="fecha" name="fecha" required placeholder="dd/mm/aaaa">
+        <br>
+        <label>Género:</label>
+        <input type="radio" id="masculino" name="genero" value="Masculino" required>
+        <label for="masculino">Masculino</label>
+        <input type="radio" id="femenino" name="genero" value="Femenino">
+        <label for="femenino">Femenino</label>
+       
+        <br>
+     </fieldset>
+
+
+     <fieldset>
+        <legend>Información de contacto</legend>
+        <label for="correo">Dirección de Correo Electrónico:</label>
+   <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+        <br>
+        <label for="telefono">Número de Teléfono:</label>
+   <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 12345678">
+        <br>
+        <label for="direccion">Dirección:</label>
+   <textarea id="direccion" name="direccion" rows="2" cols="30" placeholder="Ingrese su dirección"></textarea>
+        <br>
+     </fieldset>
+          
+     <fieldset>
+        <legend>Información de cuenta</legend>
+        <label for="usuario">Nombre de Usuario:</label>
+   <input type="text" id="usuario" name="usuario" required placeholder="Ingrese su nombre de usuario">
+        <br>
+        <label for="contrasena">Contraseña:</label>
+   <input type="password" id="contrasena" name="contrasena" required placeholder="Ingrese su contraseña">
+        <br>
+        <label for="confirmar_contrasena">Confirmación de Contraseña:</label>
+   <input type="password" id="confirmar_contrasena" name="confirmar_contrasena" required placeholder="Confirme su contraseña">
+        <br>
+     </fieldset>
+
+    <fieldset>
+      <legend>Preferencias</legend>
+      <label for="colorfav">Seleccionar un Color Favorito:</label>
+      <select name="colorfav" id="colorfav" required>
+         <option value="Rojo">Rojo</option>
+         <option value="Azul">Azul</option>
+         <option value="Verde">Verde</option>
+         <option value="Amarillo">Amarillo</option>
+      </select>
+      <br><br>
+      <input type="checkbox" id="terminos" name="terminos" required>
+      <label for="terminos">Aceptar Términos y Condiciones</label>
+    </fieldset>
+     
+
+
+   </form>
+</body>
+</html>
